@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+
+  <!-- Зона LLM -->
+  <rect x="320" y="300" width="590" height="204" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-dasharray="6 5"/>
+  <text x="340" y="490" font-size="16" fill="#9a3412">Работает, только если правилам не хватает данных</text>
+
+  <!-- Стрелки -->
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M280 120 H338"/>
+    <path d="M590 120 H648"/>
+    <path d="M900 120 H958"/>
+    <path d="M465 190 V328"/>
+    <path d="M590 390 H648"/>
+    <path d="M730 330 V192"/>
+    <path d="M850 190 V250 H1060 V328"/>
+  </g>
+  <g font-size="16" fill="#334155">
+    <text x="477" y="240">причина неясна</text>
+    <text x="477" y="262">или есть комментарий</text>
+    <text x="742" y="252">годится</text>
+  </g>
+
+  <!-- Верхний ряд: каждый день -->
+  <g stroke-width="2">
+    <rect x="40" y="50" width="240" height="140" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+    <rect x="340" y="50" width="250" height="140" rx="12" fill="#e0f2fe" stroke="#38bdf8"/>
+    <rect x="650" y="50" width="250" height="140" rx="12" fill="#e0f2fe" stroke="#38bdf8"/>
+    <rect x="960" y="50" width="200" height="140" rx="12" fill="#dcfce7" stroke="#4ade80"/>
+    <rect x="340" y="330" width="250" height="134" rx="12" fill="#ffedd5" stroke="#fb923c"/>
+    <rect x="650" y="330" width="240" height="134" rx="12" fill="#ffedd5" stroke="#fb923c"/>
+    <rect x="960" y="330" width="200" height="134" rx="12" fill="#f1f5f9" stroke="#94a3b8"/>
+  </g>
+  <g font-size="21" font-weight="600" fill="#0f172a">
+    <text x="60" y="86">Таблица</text>
+    <text x="360" y="86">Правила</text>
+    <text x="670" y="86">Сводка</text>
+    <text x="980" y="86">Telegram</text>
+    <text x="360" y="366">Gemini</text>
+    <text x="670" y="366">Проверка ответа</text>
+    <text x="980" y="366">Архив</text>
+  </g>
+  <g font-size="16" fill="#334155">
+    <text x="60" y="114">data/sales.csv</text>
+    <text x="60" y="138">продажи, реклама,</text>
+    <text x="60" y="162">остатки, комментарий</text>
+
+    <text x="360" y="114">все расчёты, сигналы,</text>
+    <text x="360" y="138">действие, деньги</text>
+    <text x="360" y="162">под угрозой</text>
+
+    <text x="670" y="114">что не так, что сделать,</text>
+    <text x="670" y="138">сначала самое дорогое</text>
+
+    <text x="980" y="114">одно сообщение</text>
+    <text x="980" y="138">менеджеру</text>
+    <text x="980" y="162">или в чат команды</text>
+
+    <text x="360" y="394">объясняет причину,</text>
+    <text x="360" y="418">выбирает действие</text>
+    <text x="360" y="442">из готового списка</text>
+
+    <text x="670" y="394">нет своих цифр,</text>
+    <text x="670" y="418">сигнал не отменён,</text>
+    <text x="670" y="442">действие из списка</text>
+
+    <text x="980" y="394">reports/дата.json</text>
+    <text x="980" y="418">разбор по каждому</text>
+    <text x="980" y="442">товару</text>
+  </g>
+
+  <text x="40" y="546" font-size="17" fill="#334155">Нет ключа, сбой или ответ не прошёл проверку: сводка всё равно уходит.</text>
+  <text x="40" y="572" font-size="17" fill="#334155">Товар остаётся в ней с советом правил или с пометкой «разобраться вручную».</text>
+</svg>
